@@ -103,7 +103,7 @@ Deployment profiles (same configuration model at every size):
 
 This Syntrixia® product is available under the free Metrologia License to Use. In short (the license text controls):
 
-- Eligibility: 100 to 3000 employees, counted together with all affiliates.
+- Eligibility: up to 3000 employees, counted together with all affiliates.
 - On-premises only: run it on hardware you own and control at your own sites; no public cloud or third-party hosting.
 - Internal use only: no resale, sublicensing, hosting for others or providing it as a service.
 - No disclosure: no code or other artifact may be shown to anyone without Metrologia's prior written consent.

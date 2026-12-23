@@ -19,7 +19,7 @@ General proprietary license for sale, published beside this file: `METROLOGIA-LI
 
 | #  | Master term                       | In short                                                                                                      | Clause |
 |----|-----------------------------------|---------------------------------------------------------------------------------------------------------------|--------|
-| 1  | Free for small and mid-size firms | No fee once Metrologia approves your application: 100 to 3000 employees, aggregated with Affiliates            | 4, 5   |
+| 1  | Free for small and mid-size firms | No fee once Metrologia approves your application: up to 3000 employees, aggregated with Affiliates            | 4, 5   |
 | 2  | On-premises only                  | Run it only on hardware you control at your own sites; never on third-party cloud or hosting                  | 6      |
 | 3  | Modify, but share back            | You may modify it for your own use, and you must give Metrologia your Modifications                           | 7      |
 | 4  | Internal use only                 | You may not sell, license, lend or otherwise provide the Syntrixia Suite or any Customized Version to anyone  | 8      |
@@ -30,7 +30,7 @@ General proprietary license for sale, published beside this file: `METROLOGIA-LI
 
 1.4 **Relationship to the license for sale; which license applies.** Every Syntrixia® product repository publishes two licenses side by side: this Agreement (`METROLOGIA-FREE-LICENSE.md`, the free License-to-Use) and the general license for sale (`METROLOGIA-LICENSE.md`). How to apply for this Agreement is described in `LICENSE-REQUEST.md` in the same repository; the online application is at https://www.metrologia.io/apply_license.html.
 
-(a) **This Agreement.** This Agreement governs only an organisation that (i) has 100 to 3000 Employees, aggregated with its Affiliates, and otherwise is an Eligible Licensee under clause 5; (ii) has applied as `LICENSE-REQUEST.md` describes; and (iii) has received Metrologia's written approval of that application; and then only for internal use of a Syntrixia® product in its own On-Premises Environment within the scope of clause 4.
+(a) **This Agreement.** This Agreement governs only an organisation that (i) has up to 3000 Employees, aggregated with its Affiliates, and otherwise is an Eligible Licensee under clause 5; (ii) has applied as `LICENSE-REQUEST.md` describes; and (iii) has received Metrologia's written approval of that application; and then only for internal use of a Syntrixia® product in its own On-Premises Environment within the scope of clause 4.
 (b) **License for sale.** `METROLOGIA-LICENSE.md` governs every other use, including paid Commercial Licenses, consulting, setup, customisation and support services, any organisation that is not eligible or whose application is not approved, and any use beyond the scope of this Agreement. For Commercial Licenses, consulting and services: https://www.metrologia.io/contact_sale.html.
 (c) **Precedence.** For a reader of a product repository: this Agreement applies only after Metrologia approves the application; until then, and in every other case, `METROLOGIA-LICENSE.md` applies. Where an approved Eligible Licensee also signs a Commercial License or buys services, this Agreement governs the approved free use and `METROLOGIA-LICENSE.md` governs the paid or additional use, and the liability cap of each license (clause 17.2 here) applies only to claims under that license. If the two licenses appear to conflict on a given use, `METROLOGIA-LICENSE.md` prevails, except that it does not withdraw a right that this Agreement expressly grants to an approved Eligible Licensee.
 (d) **Common terms.** Both licenses impose the same core duties: use only in the Licensee's own environments (under this Agreement, the On-Premises Environment of clause 6); no sale, resale, sublicensing or provision of the Syntrixia Suite or any Customized Version, and no Third-Party Hosting, including public cloud (clauses 4.4, 6 and 8); confidentiality and no disclosure of any Artifact without Metrologia's prior Written Consent (clause 9); protection of Metrologia's copyright, trade secrets and other IP (clause 10); and termination of rights for breach (clause 15).
@@ -54,7 +54,7 @@ General proprietary license for sale, published beside this file: `METROLOGIA-LI
 - **Written Consent**: a document signed (including by electronic signature) by an authorized officer of Metrologia that expressly references this Agreement. Email from a Metrologia address counts only if it states it is a Written Consent. Silence, course of dealing and oral statements are never consent.
 - **On-Premises Environment**, **Third-Party Hosting**, **Third-Party Components**, **Excluded Components**, **Measurement Date**: defined in clauses 6.1, 6.2, 11.1, 11.3 and 5.4.
 - **Upstream License**: the license of the owner of a Third-Party Component.
-- **Eligibility Band**: a headcount of at least 100 and at most 3000 Employees (clause 5.1(a)).
+- **Eligibility Band**: a headcount of at most 3000 Employees (clause 5.1(a)).
 - **Commercial License**: a separately signed, paid license from Metrologia (general terms: `METROLOGIA-LICENSE.md`).
 
 ---
@@ -89,14 +89,14 @@ General proprietary license for sale, published beside this file: `METROLOGIA-LI
 
 5.1 **Eligibility.** Licensee is an "Eligible Licensee" only while all of the following are true:
 
-(a) **Headcount.** Licensee's headcount, aggregated with all Affiliates under clause 5.3, is at least 100 and at most 3000 Employees. Approximate figures ("about 3000") have no effect: the numbers in this clause control.
+(a) **Headcount.** Licensee's headcount, aggregated with all Affiliates under clause 5.3, is at most 3000 Employees. Approximate figures ("about 3000") have no effect: the numbers in this clause control.
 (b) **Not a governmental body.** Licensee is not a government body, public institution, state-owned or state-controlled enterprise, or public school or university, and is not owned or controlled 50 percent or more by any of them, unless Metrologia gives a Written Consent after review.
 (c) **Not a competitor.** Licensee does not offer a product or service that competes with the Syntrixia Suite, unless Metrologia gives a Written Consent.
 (d) **Export and sanctions status.** Licensee satisfies clause 12.
 (e) **Accuracy.** Licensee's certifications under this clause and clause 14 are true and complete.
 (f) **Approved application.** Licensee has applied as `LICENSE-REQUEST.md` describes and Metrologia has approved the application in writing; approval may be withdrawn only as clause 15 provides.
 
-5.2 **Single eligibility band.** There is one eligibility band, 100 to 3000 Employees, as stated in clause 5.1(a). All Eligible Licensees carry the same rights.
+5.2 **Single eligibility band.** There is one eligibility band, up to 3000 Employees, as stated in clause 5.1(a). All Eligible Licensees carry the same rights.
 
 5.3 **How headcount is counted.**
 
@@ -107,11 +107,11 @@ General proprietary license for sale, published beside this file: `METROLOGIA-LI
 
 5.4 **Measurement Date.** Headcount is measured (a) on the date Licensee first accepts this Agreement, (b) on each anniversary of that date, and (c) within 30 days after any merger, acquisition, change of control or other transaction that changes Licensee's group.
 
-5.5 **Country-specific status is additional, not a substitute.** The 100 and 3000 Employee limits are license-only criteria and are not the legal definition of "small business", "SME" or "mid-sized enterprise" in any country. Statutory definitions differ: for example, SBA size standards in the U.S. are mostly industry-specific, commonly 500 Employees for manufacturing; Japan's SME Basic Act uses capital OR headcount by sector (manufacturing: JPY 300 million or 300 regular employees) and treats non-SME firms with up to 2,000 regular employees as 中堅企業; and Korea defines 중소기업 and 중견기업 by revenue, independence and group tests rather than headcount. Meeting a statutory definition does not make Licensee eligible, and exceeding one does not by itself make Licensee ineligible; only clause 5.1 decides. Metrologia may ask Licensee to supply, as additional evidence, the status document of its country (for example, a Korean 중소기업확인서 or 중견기업확인서, or Japanese registry and social-insurance headcount evidence).
+5.5 **Country-specific status is additional, not a substitute.** The 3000 Employee limit is a license-only criterion and is not the legal definition of "small business", "SME" or "mid-sized enterprise" in any country. Statutory definitions differ: for example, SBA size standards in the U.S. are mostly industry-specific, commonly 500 Employees for manufacturing; Japan's SME Basic Act uses capital OR headcount by sector (manufacturing: JPY 300 million or 300 regular employees) and treats non-SME firms with up to 2,000 regular employees as 中堅企業; and Korea defines 중소기업 and 중견기업 by revenue, independence and group tests rather than headcount. Meeting a statutory definition does not make Licensee eligible, and exceeding one does not by itself make Licensee ineligible; only clause 5.1 decides. Metrologia may ask Licensee to supply, as additional evidence, the status document of its country (for example, a Korean 중소기업확인서 or 중견기업확인서, or Japanese registry and social-insurance headcount evidence).
 
 5.6 **Leaving the band; grace period; conversion.**
 
-(a) If Licensee's headcount falls outside the 100 to 3000 Employee band at any Measurement Date, or Licensee otherwise stops being an Eligible Licensee, Licensee shall notify Metrologia in writing within 30 days.
+(a) If Licensee's headcount exceeds 3000 Employees at any Measurement Date, or Licensee otherwise stops being an Eligible Licensee, Licensee shall notify Metrologia in writing within 30 days.
 (b) From the date of the notice or, if earlier, the date Licensee knew or should have known, Licensee has a grace period of 180 days to (i) sign a Commercial License or (ii) cease all use and comply with clause 15.4.
 (c) During the grace period the grant continues on the same terms, without any right to expand use. Ineligibility caused by clause 5.1(b), (c), (d) or (e) has no grace period.
 (d) Metrologia will offer Commercial License terms in good faith at its then-current standard terms. It has no duty to accept Licensee's price or terms.
@@ -356,5 +356,5 @@ Access by Licensee's Employees from their homes or other locations to equipment 
 
 Metrologia, LLC
 809 Whitetail Dr, Round Rock, TX 78681, USA
-To apply for this free License-to-Use (eligibility 100 to 3000 Employees including Affiliates): see `LICENSE-REQUEST.md` and https://www.metrologia.io/apply_license.html
+To apply for this free License-to-Use (eligibility up to 3000 Employees including Affiliates): see `LICENSE-REQUEST.md` and https://www.metrologia.io/apply_license.html
 For Commercial Licenses under `METROLOGIA-LICENSE.md`, consulting, setup, customisation and support: see https://www.metrologia.io/contact_sale.html
